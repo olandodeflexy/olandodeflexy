@@ -9,6 +9,7 @@ I work in payments, so I don't describe my employer's systems. The code here and
 | Project | What it does |
 |---|---|
 | [IaCStudio](https://github.com/olandodeflexy/IaCStudio) | A visual builder for Terraform, OpenTofu and Ansible that runs on your own machine. It sorts every planned change by risk before you apply it, and AI agents start read-only. |
+| [Kafka on Kubernetes](https://github.com/olandodeflexy/kafka-on-kubernetes) | A small Kafka cluster with clients outside of it, and six drills that break it on purpose. They show what a client notices, and whether anything that Kafka confirmed is gone. |
 | [OpenSearch Capacity Guard](https://github.com/olandodeflexy/swamp-opensearch-capacity-guard) | Six checks that warn before an OpenSearch cluster runs out of memory. A mock cluster comes with it, so you can watch them fail and then pass. |
 | [Kubernetes Incident Assistant](https://github.com/olandodeflexy/cloudflare-k8s-incident-assistant) | Paste pod status, events and logs, and it separates what the evidence shows from what might explain it. Every claim links to the line it came from. |
 | [AWS platform lab](https://github.com/olandodeflexy/nhost-platform-lab) | A learning lab: three AWS accounts, Terraform with Terragrunt, and a release pipeline that never stores an AWS key. |
